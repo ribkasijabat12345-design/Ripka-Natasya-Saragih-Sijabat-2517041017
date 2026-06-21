@@ -1,0 +1,1 @@
+# Ripka-Natasya-Saragih-Sijabat-2517041017
